@@ -1,6 +1,6 @@
 {
   "name": "make-sense",
-  "version": "1.0.20261116",
+  "version": "1.0.20261224",
   "author": "FasterEdge <fasteredge@mutantcat.org>",
   "repository": {
     "type": "git",
@@ -47,7 +47,7 @@
     "preview": "vite preview --host --port 3000",
     "test": "jest",
     "test:coverage": "jest --coverage",
-    "lint": "eslint src/**/*.ts src/**.tsx"
+    "lint": "eslint \"src/**/*.{ts,tsx}\""
   },
   "browserslist": {
     "production": [
@@ -81,8 +81,10 @@
     "@typescript-eslint/eslint-plugin": "^8.72.2",
     "@typescript-eslint/parser": "^8.72.2",
     "@vitejs/plugin-react": "^6.3.0",
-    "eslint": "^10.15.0",
+    "@eslint/js": "^9.39.5",
+    "eslint": "^9.39.5",
     "eslint-plugin-react": "^7.37.5",
+    "globals": "^14.0.0",
     "identity-obj-proxy": "^3.0.0",
     "jest": "^30.5.2",
     "jest-environment-jsdom": "^30.5.2",
@@ -94,14 +96,17 @@
     "ts-node": "^10.9.2",
     "tslint": "^6.1.3",
     "tslint-react": "^5.0.0",
-    "typescript": "^7.0.2",
+    "typescript": "^5.9.3",
     "vite": "^8.3.8",
     "vite-tsconfig-paths": "^6.1.1"
   },
   "overrides": {
     "deepmerge": "4.0.0",
     "glob": "14.0.6",
-    "minimatch": "11.0.8"
+    "jsdom": "31.3.0",
+    "minimatch": "11.0.22",
+    "parse5": "8.1.1",
+    "yaml": "2.9.1"
   },
   "allowScripts": {
     "@swc/core@1.16.22": true,
