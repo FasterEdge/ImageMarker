@@ -77,9 +77,9 @@ jobs:
         uses: softprops/action-gh-release@v2
         with:
           tag_name: ${{ github.event.inputs.tag || github.event.release.tag_name || github.ref_name }}
-          name: 'ImageMarker v${{ github.event.inputs.tag || github.event.release.tag_name || github.ref_name }}'
+          name: 'ImageMarker ${{ github.event.inputs.tag || github.event.release.tag_name || github.ref_name }}'
           body: |
-            ## ImageMarker v${{ github.event.inputs.tag || github.event.release.tag_name || github.ref_name }}
+            ## ImageMarker ${{ github.event.inputs.tag || github.event.release.tag_name || github.ref_name }}
 
             ### 离线静态站点包
             - `imagemarker-web.tar.gz`：解压后可用任意静态文件服务器或 `npx serve` 直接托管。
